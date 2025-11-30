@@ -12,5 +12,6 @@ public class Main {
             System.out.println("i = " + i);
         }
         System.out.println("Test new branch" + "dev");
+        System.out.println("Привет мир");
     }
 }
